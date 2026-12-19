@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ascii-mm-v1",
+  "name": "Signed decimal millimetres",
+  "verification": "fixture-only",
+  "transports": ["serial", "tcp", "virtual", "keyboard"],
+  "frame": {
+    "kind": "delimiter",
+    "encoding": "ascii",
+    "delimiter": "\r\n",
+    "maxBytes": 128
+  },
+  "decoder": {
+    "kind": "decimal",
+    "suffix": " mm",
+    "decimalSeparator": ".",
+    "sign": "optional",
+    "channel": "length",
+    "unit": "mm",
+    "scale": 1,
+    "offset": 0
+  }
+}

@@ -1,0 +1,14 @@
+name: Device compatibility
+description: Report an instrument trial or request support
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model, receiver and interface
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: OS, settings, expected and observed results
+      description: Omit identifiers and production data.
