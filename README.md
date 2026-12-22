@@ -6,10 +6,10 @@ Receive measurements from industrial instruments in Node.js. A single pipeline h
 
 ## Try it without hardware
 
-Use Node.js 24.14+ and npm. The GitHub checkout includes built files for direct installation. The package is unpublished on npm.
+Use Node.js 24.14+ and npm. The package includes built JavaScript, TypeScript declarations and a command-line tool.
 
 ```sh
-npm install github:SangramBhosale1994/industry-connect
+npm install industry-connect
 npx industry-connect simulate --count 5 --seed 42 --split
 ```
 
